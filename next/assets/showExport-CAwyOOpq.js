@@ -1,1 +1,0 @@
-import{l as e,n as t,o as n,r,t as i,u as a,w as o}from"./index-DaPj6Czc.js";async function s(s){s&&await r(e,t(o));let c=await i(s?a(e.getState()):n(),s?`My project`:`Family budget`);location.replace(URL.createObjectURL(new Blob([c],{type:`text/html`})))}export{s as showExport};
