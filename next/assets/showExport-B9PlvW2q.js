@@ -1,1 +1,0 @@
-import{i as e,t}from"./index-_u7mMkQY.js";async function n(){let n=await t(e(),`Family budget`);location.replace(URL.createObjectURL(new Blob([n],{type:`text/html`})))}export{n as showExport};
