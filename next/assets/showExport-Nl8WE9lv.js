@@ -1,1 +1,0 @@
-import{S as e,l as t,n,o as r,r as i,t as a,u as o}from"./index-DIAjU-XR.js";async function s(s){s&&await i(t,n(e));let c=await a(s?o(t.getState()):r(),s?`My project`:`Family budget`);location.replace(URL.createObjectURL(new Blob([c],{type:`text/html`})))}export{s as showExport};
